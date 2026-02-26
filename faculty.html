@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Faculty and Staff of KVK Jalaun">
+<title>Faculty & Staff | KVK Jalaun</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+<style>
+.fac-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:48px}
+.fac-card{background:#fff;border:1px solid var(--border);border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(13,51,24,.07);transition:all .25s}
+.fac-card:hover{transform:translateY(-5px);box-shadow:0 18px 48px rgba(13,51,24,.14)}
+.fac-photo{width:100%;height:260px;object-fit:cover;object-position:top center;display:block}
+.fac-fallback{width:100%;height:260px;display:flex;align-items:center;justify-content:center;font-size:5rem;color:rgba(255,255,255,.35)}
+.fac-body{padding:22px}
+.fac-name{font-size:1rem;font-weight:700;color:var(--forest);margin-bottom:4px;font-family:'Playfair Display',serif}
+.fac-desig{font-size:.78rem;color:var(--gold);font-weight:600;margin-bottom:3px}
+.fac-dept{font-size:.74rem;color:var(--tx3);margin-bottom:10px}
+.fac-div{border:none;border-top:1px solid var(--border);margin:10px 0}
+.fac-meta{font-size:.72rem;color:var(--tx3);line-height:1.7}
+.fac-meta strong{color:var(--tx2)}
+.fac-card.head{grid-column:1/-1;display:flex;gap:0;border-color:var(--forest);border-width:2px}
+.fac-card.head .fac-photo{width:280px;min-width:280px;height:auto;min-height:280px;flex-shrink:0}
+.fac-card.head .fac-fallback{width:280px;min-width:280px;min-height:280px;flex-shrink:0}
+.fac-card.head .fac-body{padding:30px 28px;display:flex;flex-direction:column;justify-content:center}
+.fac-card.head .fac-name{font-size:1.35rem}
+.head-badge{display:inline-block;background:var(--forest);color:#fff;font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 12px;border-radius:20px;margin-bottom:14px}
+.hi{background:var(--cream);border-left:4px solid var(--amber);border-radius:0 8px 8px 0;padding:12px 16px;margin-top:14px;font-size:.79rem;color:var(--tx2);line-height:1.65}
+.sup-table{width:100%;border-collapse:collapse;font-size:.84rem}
+.sup-table th{background:var(--forest);color:#fff;padding:12px 16px;text-align:left;font-size:.76rem;font-weight:600}
+.sup-table td{padding:11px 16px;border-bottom:1px solid var(--border);color:var(--tx2);vertical-align:top}
+.sup-table tr:nth-child(even) td{background:#f4f9f0}
+.sup-table tr:hover td{background:#ebf5e8}
+@media(max-width:900px){.fac-grid{grid-template-columns:1fr 1fr}.fac-card.head{flex-direction:column}.fac-card.head .fac-photo,.fac-card.head .fac-fallback{width:100%;min-width:unset;height:260px}}
+@media(max-width:600px){.fac-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="page-hero">
+  <div class="bc"><a href="index.html">Home</a><span>›</span> Faculty &amp; Staff</div>
+  <h1>Faculty &amp; Staff</h1>
+  <p>The dedicated scientific team serving the farming communities of Jalaun district since 2005</p>
+</div>
+
+<section class="sec">
+  <div class="sh"><div class="sh-bar"></div><div>
+    <h2>Scientific Staff</h2>
+    <p>Scientists and Subject Matter Specialists — KVK Jalaun · ICAR · BUAT Banda</p>
+  </div></div>
+  <p style="font-size:.87rem;line-height:1.82;color:var(--tx2);max-width:820px;margin-bottom:40px">KVK Jalaun's multidisciplinary team brings together expertise in agronomy, horticulture, animal science, plant protection, home science and soil science. Despite working with limited staff since inception in 2005, the team has achieved commendable results in technology transfer, capacity building and farm advisory across Jalaun's 9 development blocks and 942 revenue villages.</p>
+
+  <div class="fac-grid">
+
+    <!-- HEAD OF CENTRE -->
+    <div class="fac-card head">
+      <img class="fac-photo"
+        src="https://cms.kvk4.in/assets/uploads/1752662216.Dr. Maroof DD.jpeg"
+        alt="Programme Coordinator KVK Jalaun"
+        onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="fac-fallback" style="display:none;background:linear-gradient(135deg,#0d3318,#1a5c2c)">👨‍🔬</div>
+      <div class="fac-body">
+        <span class="head-badge">🏛 Head of Centre</span>
+        <div class="fac-name">Programme Coordinator</div>
+        <div class="fac-desig">Senior Scientist &amp; Programme Coordinator</div>
+        <div class="fac-dept">Krishi Vigyan Kendra, Jalaun — ICAR · BUAT Banda</div>
+        <hr class="fac-div">
+        <div class="fac-meta">
+          <strong>Address:</strong> KVK Jalaun, Govt. Agriculture Farm, Rura Mallu, PO Shahjadpura, Distt. Jalaun (UP) – 285 001<br>
+          <strong>Helpline:</strong> 1800-180-1551 (Toll Free)
+        </div>
+        <div class="hi">Leading KVK Jalaun's mandate of technology assessment, front line demonstrations, training and farm advisory across Jalaun district's 9 development blocks, 564 gram panchayats and 942 revenue villages.</div>
+      </div>
+    </div>
+
+    <!-- DR VISTER JOSHI -->
+    <div class="fac-card">
+      <img class="fac-photo"
+        src="https://cms.kvk4.in/assets/uploads/1742454902.slider1jalaun.jpg"
+        alt="Dr. Vister Joshi"
+        onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="fac-fallback" style="display:none;background:linear-gradient(135deg,#1a5c2c,#36a354)">🌾</div>
+      <div class="fac-body">
+        <div class="fac-name">Dr. Vister Joshi</div>
+        <div class="fac-desig">Subject Matter Specialist (Agronomy)</div>
+        <div class="fac-dept">Agronomy &amp; Crop Production</div>
+        <hr class="fac-div">
+        <div class="fac-meta">Specialisation in crop agronomy, seed production, organic farming and sustainable crop management for wheat, gram, sesamum, mustard and pulses of Jalaun district.</div>
+        <div class="hi" style="font-size:.73rem;margin-top:12px">📺 Featured on <strong>Doordarshan Kisan</strong> — 22 Sep 2023: Expert views on Agricultural Start-ups for rural youth of Jalaun.</div>
+      </div>
+    </div>
+
+    <!-- SMS HORTICULTURE -->
+    <div class="fac-card">
+      <img class="fac-photo"
+        src="https://cms.kvk4.in/assets/uploads/1742454933.slider2jalaun.jpg"
+        alt="SMS Horticulture"
+        onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="fac-fallback" style="display:none;background:linear-gradient(135deg,#2d6a1f,#5aad3a)">🌳</div>
+      <div class="fac-body">
+        <div class="fac-name">SMS (Horticulture)</div>
+        <div class="fac-desig">Subject Matter Specialist</div>
+        <div class="fac-dept">Horticulture, Vegetables &amp; Fruit Production</div>
+        <hr class="fac-div">
+        <div class="fac-meta">Expert in vegetable cultivation, fruit production, flower and spice growing. Provides advisory on kitchen gardens, post-harvest management and horticultural enterprise for Jalaun farmers.</div>
+      </div>
+    </div>
+
+    <!-- SMS ANIMAL SCIENCE -->
+    <div class="fac-card">
+      <img class="fac-photo"
+        src="https://cms.kvk4.in/assets/uploads/1742454949.slider3jalaun.jpg"
+        alt="SMS Animal Science"
+        onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="fac-fallback" style="display:none;background:linear-gradient(135deg,#3d4e10,#7a9620)">🐄</div>
+      <div class="fac-body">
+        <div class="fac-name">SMS (Animal Science)</div>
+        <div class="fac-desig">Subject Matter Specialist</div>
+        <div class="fac-dept">Livestock &amp; Animal Husbandry</div>
+        <hr class="fac-div">
+        <div class="fac-meta">Specialises in livestock management, dairy farming, goat rearing and poultry. Provides training and advisory to improve productivity of Jalaun's large livestock population (cattle 57,575 · buffalo 73,600 · sheep 2,30,779).</div>
+      </div>
+    </div>
+
+    <!-- SMS PLANT PROTECTION -->
+    <div class="fac-card">
+      <img class="fac-photo"
+        src="https://cms.kvk4.in/assets/uploads/1742454877.slider78jalaun.jpg"
+        alt="SMS Plant Protection"
+        onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="fac-fallback" style="display:none;background:linear-gradient(135deg,#4a1a1a,#9c3a3a)">🌿</div>
+      <div class="fac-body">
+        <div class="fac-name">SMS (Plant Protection)</div>
+        <div class="fac-desig">Subject Matter Specialist</div>
+        <div class="fac-dept">Pest &amp; Disease Management</div>
+        <hr class="fac-div">
+        <div class="fac-meta">Expert in integrated pest management, plant disease diagnosis, bio-pesticides and eco-friendly crop protection. Conducts pest surveillance and advisory across all 9 development blocks of Jalaun.</div>
+      </div>
+    </div>
+
+    <!-- SMS SOIL SCIENCE -->
+    <div class="fac-card">
+      <img class="fac-photo"
+        src="https://cms.kvk4.in/assets/uploads/1742455027.slider4jalaun.jpg"
+        alt="SMS Soil Science"
+        onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="fac-fallback" style="display:none;background:linear-gradient(135deg,#1a3d50,#2a7a8c)">🧪</div>
+      <div class="fac-body">
+        <div class="fac-name">SMS (Soil Science)</div>
+        <div class="fac-desig">Subject Matter Specialist</div>
+        <div class="fac-dept">Soil Science &amp; Agricultural Chemistry</div>
+        <hr class="fac-div">
+        <div class="fac-meta">Expertise in soil testing, soil health management, balanced fertilizer use and micronutrient management. Supports Soil Testing Lab and Soil Health Card programme for Jalaun district farmers.</div>
+      </div>
+    </div>
+
+    <!-- SMS HOME SCIENCE -->
+    <div class="fac-card">
+      <img class="fac-photo"
+        src="https://cms.kvk4.in/assets/uploads/1742454806.slider7jalaun.jpg"
+        alt="SMS Home Science"
+        onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="fac-fallback" style="display:none;background:linear-gradient(135deg,#4a2060,#8a3aa8)">👩‍🔬</div>
+      <div class="fac-body">
+        <div class="fac-name">SMS (Home Science)</div>
+        <div class="fac-desig">Subject Matter Specialist</div>
+        <div class="fac-dept">Home Science &amp; Farm Women Development</div>
+        <hr class="fac-div">
+        <div class="fac-meta">Conducts training for farm women and rural youth in food processing, nutrition, kitchen gardening, mushroom cultivation, vermi-composting and income generation activities across Jalaun.</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- DR VISTER JOSHI FEATURE BOX -->
+  <div class="sh"><div class="sh-bar"></div><div>
+    <h2>Featured — Dr. Vister Joshi on Doordarshan Kisan</h2>
+    <p>22 September 2023</p>
+  </div></div>
+  <div style="display:flex;gap:28px;align-items:flex-start;background:#fff;border:1px solid var(--border);border-radius:16px;padding:28px;margin-bottom:10px">
+    <img src="https://cms.kvk4.in/assets/uploads/1742454902.slider1jalaun.jpg"
+         alt="Dr Vister Joshi at Doordarshan Kisan"
+         style="width:200px;height:200px;border-radius:12px;object-fit:cover;flex-shrink:0"
+         onerror="this.outerHTML='<div style=\'width:200px;height:200px;border-radius:12px;background:linear-gradient(135deg,#1a5c2c,#36a354);display:flex;align-items:center;justify-content:center;font-size:3rem;color:rgba(255,255,255,.4);flex-shrink:0\'>🌾</div>'">
+    <div>
+      <div style="display:inline-block;background:#dff2e6;color:var(--green);font-size:.62rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:10px;margin-bottom:10px">📺 Doordarshan Kisan</div>
+      <h3 style="font-family:'Playfair Display',serif;font-size:1.25rem;color:var(--forest);margin-bottom:6px">Dr. Vister Joshi</h3>
+      <div style="font-size:.82rem;color:var(--gold);font-weight:600;margin-bottom:14px">Subject Matter Specialist (Agronomy) — KVK Jalaun</div>
+      <p style="font-size:.86rem;color:var(--tx2);line-height:1.78;margin-bottom:12px">Dr. Vister Joshi from KVK Jalaun delivered his expert views on <strong>Agricultural Start-ups</strong> at Doordarshan Kisan on 22nd September 2023. He highlighted opportunities in agri-entrepreneurship for rural youth of Jalaun district — covering organic produce, seed production, value addition and farm-based enterprises.</p>
+      <p style="font-size:.86rem;color:var(--tx2);line-height:1.78">This appearance on the national agriculture channel highlighted KVK Jalaun's commitment to promoting agri-enterprise beyond traditional farming, inspiring the next generation of farmers in Jalaun to explore technology-driven agricultural businesses.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SUPPORT STAFF -->
+<section class="sec sec-cream">
+  <div class="sh"><div class="sh-bar"></div><div>
+    <h2>Support Staff</h2>
+    <p>Programme Assistants, Farm Manager and supporting team of KVK Jalaun</p>
+  </div></div>
+  <table class="sup-table">
+    <thead>
+      <tr><th>S.No.</th><th>Designation</th><th>Subject / Area</th><th>Role at KVK Jalaun</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td>Programme Assistant (Computer)</td><td>Computer &amp; IT</td><td>IT support, data management, website and documentation at KVK Jalaun</td></tr>
+      <tr><td>2</td><td>Farm Manager</td><td>Farm Operations</td><td>Day-to-day management of the demonstration farm at Govt. Agriculture Farm, Rura Mallu</td></tr>
+      <tr><td>3</td><td>Technical Assistant (Agronomy)</td><td>Agronomy</td><td>Field assistance in OFTs, FLDs and crop demonstrations across Jalaun development blocks</td></tr>
+      <tr><td>4</td><td>Technical Assistant (Horticulture)</td><td>Horticulture</td><td>Support to horticultural demonstrations, nursery management and vegetable production trials</td></tr>
+      <tr><td>5</td><td>Skilled Supporting Staff</td><td>Farm Operations</td><td>Field work, farm maintenance and logistical support for all KVK Jalaun activities</td></tr>
+      <tr><td>6</td><td>Driver</td><td>Vehicle Operation</td><td>Transportation for field visits, off-campus training and farmer outreach across Jalaun district</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- CONTACT TEAM -->
+<section class="sec sec-dark">
+  <div class="sh"><div class="sh-bar"></div><div>
+    <h2>Reach Our Team</h2>
+    <p>For advisory, training enquiry or to meet our scientists</p>
+  </div></div>
+  <div class="g3">
+    <div class="card-dark">
+      <span class="code">📍</span>
+      <h3>Visit KVK Jalaun</h3>
+      <p>Govt. Agriculture Farm, Rura Mallu, PO Shahjadpura, Distt. Jalaun (UP) – 285 001<br><br>Monday – Saturday &nbsp;·&nbsp; 9:00 AM – 5:00 PM</p>
+    </div>
+    <div class="card-dark">
+      <span class="code">📞</span>
+      <h3>Kisan Helpline</h3>
+      <p>Speak directly with our Subject Matter Specialists on any farm-related query.<br><br><strong style="color:var(--amber);font-size:1.15rem">1800-180-1551</strong><br>Toll Free &nbsp;·&nbsp; Mon – Sat</p>
+    </div>
+    <div class="card-dark">
+      <span class="code">🌐</span>
+      <h3>Online</h3>
+      <p>Visit our website for advisories, news, reports and farmer resources.<br><br>
+        <a href="http://jalaun.kvk4.in" style="color:var(--amber)">jalaun.kvk4.in</a><br><br>
+        <a href="contact.html" style="color:var(--amber)">Send us a message →</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<script src="shared.js"></script>
+</body>
+</html>
